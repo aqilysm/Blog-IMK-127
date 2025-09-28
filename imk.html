@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AmbiTable — Meja Interaktif Futuristik</title>
+  <style>
+    /* Reset & base */
+    *, *::before, *::after {box-sizing: border-box;}
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: radial-gradient(ellipse at top, #0f2027 0%, #203a43 50%, #2c5364 100%);
+      color: #e0e8ef;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      background: linear-gradient(90deg, #00f5ff 0%, #00ffa0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(0,255,200,0.4);
+    }
+    header p {
+      color: #a7bacd;
+      margin-top: 12px;
+    }
+    article {
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 40px rgba(0,255,200,0.05);
+      backdrop-filter: blur(12px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    article:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 50px rgba(0,255,200,0.2);
+    }
+    h2 {
+      color: #9cf6ff;
+      font-size: 1.8rem;
+      margin-top: 0;
+      text-shadow: 0 0 8px rgba(0,255,255,0.3);
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #9bb5c5;
+      margin-bottom: 20px;
+    }
+    ol, ul {
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .section-title {
+      margin-top: 24px;
+      font-size: 1.2rem;
+      color: #7de3ff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-left: 4px solid #00ffa0;
+      padding-left: 8px;
+    }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+    .specs ul {
+      list-style: none;
+      padding: 0;
+    }
+    .specs li::before {
+      content: '✦';
+      margin-right: 6px;
+      color: #00ffa0;
+    }
+    pre {
+      background: rgba(0,0,0,0.6);
+      color: #b8f6ff;
+      padding: 14px;
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #88a5b5;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+    .img-wrap {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .img-wrap svg {
+      max-width: 100%;
+      height: auto;
+      filter: drop-shadow(0 0 15px rgba(0,255,200,0.2));
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AmbiTable — Meja Interaktif Futuristik</h1>
+    <p class="meta">Ide & penjelasan — 28 September 2025</p>
+  </header>
+
+  <article>
+    <h2>Ringkasan Ide</h2>
+    <p>AmbiTable adalah <strong>meja interaktif ambient</strong> yang menggabungkan proyeksi adaptif, sensor sentuh kapasitif, haptik ultrasonik, dan kecerdasan buatan. Meja ini memberikan antarmuka fisik-digital yang benar-benar futuristik untuk kolaborasi, hiburan, dan transaksi publik.</p>
+
+    <div class="section-title">Cara Kerja</div>
+    <ol>
+      <li><strong>Deteksi & identifikasi:</strong> Sensor LiDAR, kamera depth, dan grid kapasitif membaca gestur dan posisi pengguna.</li>
+      <li><strong>Proyeksi adaptif:</strong> Proyektor short-throw menampilkan UI dinamis yang menyesuaikan posisi pengguna.</li>
+      <li><strong>Sentuhan & haptik:</strong> Haptik ultrasonik menciptakan sensasi klik tanpa tombol fisik.</li>
+      <li><strong>AI kontekstual:</strong> Engine AI menyesuaikan mode interaksi sesuai pola aktivitas.</li>
+    </ol>
+
+    <div class="section-title">Komponen Utama</div>
+    <div class="specs">
+      <div>
+        <strong>Hardware</strong>
+        <ul>
+          <li>Proyektor short-throw laser</li>
+          <li>Panel kaca difus</li>
+          <li>Sensor LiDAR + kamera depth</li>
+          <li>Grid kapasitif & modul ultrasonik</li>
+          <li>Edge computer NPU</li>
+        </ul>
+      </div>
+      <div>
+        <strong>Software</strong>
+        <ul>
+          <li>Pengenalan gestur real-time</li>
+          <li>AI konteks adaptif</li>
+          <li>Rendering proyeksi</li>
+          <li>API pembayaran & sinkronisasi</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">Sketsa Visual</div>
+    <div class="img-wrap">
+      <svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi AmbiTable">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1">
+            <stop offset="0" stop-color="#0ff" />
+            <stop offset="1" stop-color="#0fa" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="800" height="480" rx="14" fill="url(#g)" opacity="0.1" />
+        <rect x="80" y="80" width="640" height="320" rx="18" fill="#0a0f12" stroke="#00eaff" stroke-width="2" />
+        <rect x="150" y="120" width="220" height="120" rx="8" fill="#112a3a" stroke="#00ffa0" />
+        <rect x="420" y="120" width="200" height="80" rx="8" fill="#132e40" stroke="#00eaff" />
+        <rect x="420" y="210" width="200" height="160" rx="8" fill="#113336" stroke="#00ffa0" />
+        <g fill="#ffa"
+          stroke="#aa8" stroke-width="1">
+          <ellipse cx="140" cy="320" rx="30" ry="18" />
+          <ellipse cx="660" cy="320" rx="30" ry="18" />
+        </g>
+        <circle cx="100" cy="100" r="6" fill="#0ff" />
+        <text x="110" y="105" font-size="12" fill="#bdf">Sensor LiDAR</text>
+        <circle cx="700" cy="100" r="6" fill="#0ff" />
+        <text x="710" y="105" font-size="12" fill="#bdf">Proyektor</text>
+        <rect x="360" y="60" width="80" height="22" rx="6" fill="#0a0f12" stroke="#00eaff" />
+        <text x="372" y="76" font-size="12" fill="#bdf">Edge NPU</text>
+      </svg>
+    </div>
+
+  <footer>
+    ©124240127 - IMK    
+  </footer>
+</body>
+</html>
